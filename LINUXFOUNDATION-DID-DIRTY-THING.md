@@ -1,1 +1,0 @@
-Hey, stand out!!
