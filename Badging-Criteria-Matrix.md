@@ -108,15 +108,15 @@ td
  <col width=433 style='mso-width-source:userset;mso-width-alt:13866;width:325pt'>
  <tr height=28 style='height:21.0pt'>
   <td colspan=6 height=28 class=xl67 width=1166 style='height:21.0pt;
-  width:874pt'>Best Practices Criteria</td>
+  width:874pt'> <B> Best Practices Criteria</B> </td>
  </tr>
  <tr class=xl68 height=21 style='height:16.0pt'>
-  <td height=21 class=xl69 width=385 style='height:16.0pt;width:289pt'>Criteria</td>
-  <td class=xl68>Must</td>
-  <td class=xl68>Should</td>
-  <td class=xl68>May</td>
-  <td class=xl68>Suggested</td>
-  <td class=xl68>Exceptions</td>
+  <td height=21 class=xl69 width=385 style='height:16.0pt;width:289pt'><B>Criteria</B></td>
+  <td class=xl68><B>Must</B></td>
+  <td class=xl68><B>Should</B></td>
+  <td class=xl68><B>May</B></td>
+  <td class=xl68><B>Suggested</B></td>
+  <td class=xl68><B>Exceptions</B></td>
  </tr>
  <tr height=21 style='height:16.0pt'>
   <td height=21 class=xl70 width=385 style='height:16.0pt;width:289pt'>Projet
