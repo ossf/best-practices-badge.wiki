@@ -15,3 +15,5 @@ We provide a simple script that does the work, and we emphasize using widely-use
 2. The script variables are not handled in a terribly robust way, such that CTRL-C/re-run script may not be successful. A simple fix may be deleting the .rbenv folder and re-running the script.
 
 3. Using Mac OS X it may be necessary to install the postgresql server from macports rather than brew because of the way macports sets up the server.
+
+4. It is possibly best to do everything within a virtual machine.  This will allow you to blow away mistakes and reset much quicker during the installation process.
