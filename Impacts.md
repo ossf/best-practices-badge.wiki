@@ -26,3 +26,15 @@ I'm delighted to report that the ZAP folks have made great strides in their auto
 # Xen
 
 The Xen project is making changes based on the badge criteria; to my knowledge the details are not yet public.
+
+# vim-metamath
+
+[vim-metamath has a badge](https://bestpractices.coreinfrastructure.org/projects/24).
+
+To get a badge, the project made changes:
+* An automated test suite was added.
+* Text was added to meet "The information on how to contribute SHOULD include the requirements for acceptable contributions (e.g., a reference to any required coding standard). (URL required) [contribution_requirements]"
+* It was modified to meet, "The project MUST have a unique version number for each release intended to be used by users. [version_unique]
+* It was modified to meet, "The project MUST provide, in each release, release notes that are a human-readable summary of major changes in that release. (URL required) [release_notes]"
+
+
