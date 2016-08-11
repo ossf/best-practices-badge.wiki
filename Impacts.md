@@ -1,4 +1,4 @@
-Here are some of the OSS projects that have made improvements to get a badge.  Since one of the purposes of the badge is to encourage these changes, this is fantastic, and we're very grateful to projects who were willing to make those changes and tell us about them.
+Here are some of the OSS projects that have made improvements so that they could get a badge.  Since one of the purposes of the badge is to encourage improvements to projects if they are lacking, this is fantastic.  We're very grateful to the projects who were willing to make those changes *and* tell us about them.
 
 # OWASP ZAP
 
