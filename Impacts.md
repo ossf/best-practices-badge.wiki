@@ -21,7 +21,7 @@ I'm delighted to report that the ZAP folks have made great strides in their auto
 
 # MediaWiki
 
-MediaWiki is working on a badge. [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).
+[MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).
 
 # Xen
 
