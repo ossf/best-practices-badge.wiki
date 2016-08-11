@@ -18,3 +18,11 @@ I'm delighted to report that the ZAP folks have made great strides in their auto
 [league/commonmark (a CommonMark implementation)](https://bestpractices.coreinfrastructure.org/projects/126) got a badge.
 
 [Colin O'Dell reported](http://lists.coreinfrastructure.org/pipermail/cii-badges/2016-May/000240.html), "thank you for your work on the CII Best Practices program!  Having a concrete list of best practices was a huge help in finding and fixing the gaps in my project.  I'm looking forward to seeing more and more projects get their badges."
+
+# MediaWiki
+
+MediaWiki is working on a badge. [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).
+
+# Xen
+
+The Xen project is making changes based on the badge criteria; to my knowledge the details are not yet public.
