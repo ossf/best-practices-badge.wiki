@@ -19,6 +19,12 @@ I'm delighted to report that the ZAP folks have made great strides in their auto
 
 [Colin O'Dell reported](http://lists.coreinfrastructure.org/pipermail/cii-badges/2016-May/000240.html), "thank you for your work on the CII Best Practices program!  Having a concrete list of best practices was a huge help in finding and fixing the gaps in my project.  I'm looking forward to seeing more and more projects get their badges."
 
+In a private email to David A. Wheeler on 2016-08-11, Colin O'Dell reported that, "The PHP League (of which league/commonmark is a member project) already had some [strict guidelines](http://thephpleague.com/#quality) and [best practices](https://github.com/thephpleague/skeleton) in the project template which aligned very well with your best practices.  If I recall correctly, the only additional things I had to implement were:
+* TLS for the website (and all links from the repository to the website)
+* Publishing the process for reporting vulnerabilities."
+
+"Even though the changes were relatively minimal in my case, I do think having that master checklist was very beneficial - we were able to resolve a couple gaps and see that our other best practices were aligned with the broader open-source community."
+
 # MediaWiki
 
 [MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).
