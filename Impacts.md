@@ -47,6 +47,8 @@ To get a badge, the project made changes:
 
 # The Assimilation Project
 
-Alan Robertson reports that he did change some things in the Assimilation project in response to the badging project criteria.  One was setting up coding guidelines.
+Alan Robertson reports that he did change some things in the Assimilation project in response to the badging project criteria:
+* Set up coding guidelines.
+* Set up a process for vulnerability reports; he plans to have a dedicated email address and document it.
 
-David A. Wheeler believes that they also made a change to make it clear how to report vulnerabilities.
+The "general information" website (mostly source documentation) didn't support TLS; he investigating how to fix that.
