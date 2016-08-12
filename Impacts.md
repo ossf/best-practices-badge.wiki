@@ -1,4 +1,6 @@
-Here are some of the OSS projects that have made improvements so that they could get a badge.  Since one of the purposes of the badge is to encourage improvements to projects if they are lacking, this is fantastic.  We're very grateful to the projects who were willing to make those changes *and* tell us about them.  This is not a complete list; projects aren't required to tell us what they changed, and we might not have recorded the changes here.
+Here are some of the OSS projects that have made improvements so that they could get a badge.  Since one of the purposes of the badge is to encourage improvements to projects if they are lacking, this is fantastic, and is evidence that the badge is helping.
+
+We're very grateful to the projects who were willing to make those changes *and* tell us about them.  This is not a complete list; projects aren't required to tell us what they changed, and we might not have recorded the changes here.  We also know that some projects, such as [openstack](https://bestpractices.coreinfrastructure.org/projects/246), didn't need to make any changes to get a badge.  But with those caveats, here is what we do know and can share.
 
 # OWASP ZAP
 
@@ -43,4 +45,6 @@ To get a badge, the project made changes:
 * It was modified to meet, "The project MUST have a unique version number for each release intended to be used by users. [version_unique]
 * It was modified to meet, "The project MUST provide, in each release, release notes that are a human-readable summary of major changes in that release. (URL required) [release_notes]"
 
+# The Assimilation Project
 
+They have made some changes; David A. Wheeler believes that at least one change they made was making it clear how to report vulnerabilities.
