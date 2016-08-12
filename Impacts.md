@@ -4,7 +4,7 @@ We're very grateful to the projects who were willing to make those changes *and*
 
 # OWASP ZAP
 
-OWASP ZAP is a widely-used tool for scanning web applications to look for security vulnerabilities.  I use it myself, and it was used to develop our BadgeApp application.  You can see the details here:
+OWASP ZAP is a widely-used tool for scanning web applications to look for security vulnerabilities.  We used it to help develop our BadgeApp application.  You can see the details here:
   https://bestpractices.coreinfrastructure.org/projects/24
 
 ZAP refers to the badge on its github page  <https://github.com/zaproxy/zaproxy/blob/develop/README.md> and have tweeted about it as well: <https://twitter.com/zaproxy/status/763273810149769217>.  They currently can't add the badge reference to the OWASP wiki page, as it doesn't allow external images, but they've asked if this can be changed: <http://lists.owasp.org/pipermail/owasp-wiki-editors/2016-August/000440.html>.
@@ -33,7 +33,7 @@ In a private email to David A. Wheeler on 2016-08-11, Colin O'Dell reported that
 
 # Xen
 
-The Xen project is making changes based on the badge criteria; to my knowledge the details are not yet public.
+The Xen project is making changes based on the badge criteria; to our knowledge the details are not yet public.
 
 # vim-metamath
 
