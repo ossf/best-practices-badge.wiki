@@ -47,4 +47,6 @@ To get a badge, the project made changes:
 
 # The Assimilation Project
 
-They have made some changes; David A. Wheeler believes that at least one change they made was making it clear how to report vulnerabilities.
+Alan Robertson reports that he did change some things in the Assimilation project in response to the badging project criteria.  One was setting up coding guidelines.
+
+David A. Wheeler believes that they also made a change to make it clear how to report vulnerabilities.
