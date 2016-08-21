@@ -55,7 +55,7 @@ The "general information" website (mostly source documentation) didn't support T
 
 # JSON for Modern C++
 
-The author stated that "I really appreciate some formalized quality assurance which even hobby projects can follow."
+[JSON for Modern C++](https://bestpractices.coreinfrastructure.org/projects/289) got a badge. The author stated that "I really appreciate some formalized quality assurance which even hobby projects can follow."
 
 To get the badge the project made two changes:
 * explicitly mentioned how to privately report errors.
