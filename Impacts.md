@@ -52,3 +52,14 @@ Alan Robertson reports that he did change some things in the Assimilation projec
 * Set up a process for vulnerability reports; he plans to have a dedicated email address and document it.
 
 The "general information" website (mostly source documentation) didn't support TLS; he investigating how to fix that.
+
+# JSON for Modern C++
+
+The author stated that "I really appreciate some formalized quality assurance which even hobby projects can follow."
+
+To get the badge the project made two changes:
+* explicitly mentioned how to privately report errors.
+* added a static analysis check to the continuous integration script.
+
+"Apart from that, the project was already set, and it was nice to see that nothing fundamental was missing."
+
