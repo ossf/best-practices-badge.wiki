@@ -63,3 +63,9 @@ To get the badge the project made two changes:
 
 "Apart from that, the project was already set, and it was nice to see that nothing fundamental was missing."
 
+
+# BRL-CAD
+
+[BRL-CAD](https://bestpractices.coreinfrastructure.org/projects/66) posted the following comment on 2016-08-22:
+
+>  Happy to be #8 in the list and 28th to get to 100%.  Here’s a retrospective with feedback.  In all, it took about 3 interrupted hours total to gather, fact check, and write up responses for all fields.  Probably would have taken an hour uninterrupted.  Getting to 100% passing was relatively easy for BRL-CAD with only one MUST item arguably being unmet beforehand (our website certificate didn’t match our domain, fixed).  The rest was mostly a matter of documentation and elaboration.
