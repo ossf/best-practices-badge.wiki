@@ -27,14 +27,6 @@ In a private email to David A. Wheeler on 2016-08-11, Colin O'Dell reported that
 
 "Even though the changes were relatively minimal in my case, I do think having that master checklist was very beneficial - we were able to resolve a couple gaps and see that our other best practices were aligned with the broader open-source community."
 
-# MediaWiki
-
-[MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).
-
-# Xen
-
-The Xen project is making changes based on the badge criteria; to our knowledge the details are not yet public.
-
 # vim-metamath
 
 [vim-metamath has a badge](https://bestpractices.coreinfrastructure.org/projects/24).
@@ -62,6 +54,14 @@ To get the badge the project made two changes:
 * added a static analysis check to the continuous integration script.
 
 "Apart from that, the project was already set, and it was nice to see that nothing fundamental was missing."
+
+# MediaWiki
+
+[MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).
+
+# Xen
+
+The Xen project is making changes based on the badge criteria; to our knowledge the details are not yet public.
 
 
 # BRL-CAD
