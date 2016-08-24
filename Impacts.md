@@ -27,6 +27,12 @@ In a private email to David A. Wheeler on 2016-08-11, Colin O'Dell reported that
 
 "Even though the changes were relatively minimal in my case, I do think having that master checklist was very beneficial - we were able to resolve a couple gaps and see that our other best practices were aligned with the broader open-source community."
 
+# OPNFV
+
+[OPNFV posted a blog post about their experience getting a badge](https://wiki.opnfv.org/display/security/2016/08/24/OPNFV+gets+CII+Best+Practices+Badge+for+Security+and+Quality).  They said:
+
+> The requirements to get the badge are quite extensive, so we realized we needed to do some work in order to comply. One example is that we replaced crypto algorithms that are no longer considered secure (MD5). Another example is that we updated the OPNFV wiki pages  with more specific and clear instructions on how to report security incidents. We believe that security can never be achieved by an isolated security group. The work needs to involve everybody in the project, from developers to management.
+
 # vim-metamath
 
 [vim-metamath has a badge](https://bestpractices.coreinfrastructure.org/projects/24).
