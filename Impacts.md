@@ -75,3 +75,9 @@ The Xen project is making changes based on the badge criteria; to our knowledge 
 [BRL-CAD](https://bestpractices.coreinfrastructure.org/projects/66) posted the following comment on 2016-08-22:
 
 >  Happy to be #8 in the list and 28th to get to 100%.  Here’s a retrospective with feedback.  In all, it took about 3 interrupted hours total to gather, fact check, and write up responses for all fields.  Probably would have taken an hour uninterrupted.  Getting to 100% passing was relatively easy for BRL-CAD with only one MUST item arguably being unmet beforehand (our website certificate didn’t match our domain, fixed).  The rest was mostly a matter of documentation and elaboration.
+
+# POCO C++ Libraries
+
+[POCO C++ Libraries](https://bestpractices.coreinfrastructure.org/projects/370) has earned a badge.  They said on 2016-09-13:
+
+> ... thank you for setting up the best practices site. It was really helpful for me in assessing the status of pocoproject.org, and making the necessary changes and additions.
