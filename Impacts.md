@@ -80,4 +80,4 @@ The Xen project is making changes based on the badge criteria; to our knowledge 
 
 [POCO C++ Libraries](https://bestpractices.coreinfrastructure.org/projects/370) has earned a badge.  They said on 2016-09-13:
 
-> ... thank you for setting up the best practices site. It was really helpful for me in assessing the status of pocoproject.org, and making the necessary changes and additions.
+> ... thank you for setting up the best practices site. It was really helpful for me in assessing the status of [pocoproject.org](https://pocoproject.org/), and making the necessary changes and additions.
