@@ -78,6 +78,12 @@ The Xen project is making changes based on the badge criteria; to our knowledge 
 
 # POCO C++ Libraries
 
-[POCO C++ Libraries](https://bestpractices.coreinfrastructure.org/projects/370) has earned a badge.  They said on 2016-09-13:
+[POCO C++ Libraries](https://bestpractices.coreinfrastructure.org/projects/370) has earned a badge.  Günter Obiltschnig said on 2016-09-13:
 
 > ... thank you for setting up the best practices site. It was really helpful for me in assessing the status of [pocoproject.org](https://pocoproject.org/), and making the necessary changes and additions.
+
+Some of the changes they made were:
+- updated the CONTRIBUTING.md file to include a statement on reporting security issues via email and added a link to that file to README.md.
+- updated the instructions for preparing a release in the Wiki to include running clang-analyzer.
+- enabled HTTPS for the project website (using a Let’s Encrypt certificate and certbot-auto), which was actually most of the work (including fixing all links, etc.).
+- Ran clang-analyze on the code base for peace of mind ;-)
