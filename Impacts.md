@@ -87,3 +87,14 @@ Some of the changes they made were:
 - updated the instructions for preparing a release in the Wiki to include running clang-analyzer.
 - enabled HTTPS for the project website (using a Let’s Encrypt certificate and certbot-auto), which was actually most of the work (including fixing all links, etc.).
 - Ran clang-analyze on the code base for peace of mind ;-)
+
+# CII Census
+
+The [CII census](https://github.com/linuxfoundation/cii-census) project predates the badging project, so when the census project was first created there were no badging criteria and no specific effort to get the badge.  To get the badge the CII census project had to do several things:
+
+* Create an automated test suite, and document the expectation that major changes must extend the test suite to cover that new functionality
+* Add a static analysis tool (and fix the problems it identified)
+* Document how to report vulnerabilities
+* Document the coding conventions used.
+
+The [CII census project now has a badge](https://bestpractices.coreinfrastructure.org/projects/428).
