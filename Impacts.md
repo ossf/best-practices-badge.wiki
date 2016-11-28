@@ -98,3 +98,7 @@ The [CII census](https://github.com/linuxfoundation/cii-census) project predates
 * Document the coding conventions used.
 
 The [CII census project now has a badge](https://bestpractices.coreinfrastructure.org/projects/428).
+
+# Comments from "Open Source Security" podcast
+
+The [*Open Source Security* podcast episode 14 - David A Wheeler: CII Badges](http://www.opensourcesecuritypodcast.com/2016/11/episode-14-david-wheeler-cii-badges.html) had a nice quote: "This is a fantastic project... I think it is one of the most important security things going on today without question... folks go get your badges and make the world a better place...".
