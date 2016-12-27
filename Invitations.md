@@ -8,7 +8,7 @@ Below is a list of projects that we have *not* sent an invitation (and perhaps w
 
 ## Invitations perhaps we should send
 
-* jquery
+* jQuery
 
 ## Invitations sent but have not started
 
