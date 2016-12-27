@@ -9,6 +9,7 @@ Below is a list of projects that we have *not* sent an invitation (and perhaps w
 ## Invitations perhaps we should send
 
 * jQuery
+* [Stockfish](https://en.wikipedia.org/wiki/Stockfish_%28chess%29) - reputed to be the top FLOSS chess program
 
 ## Invitations sent but have not started
 
