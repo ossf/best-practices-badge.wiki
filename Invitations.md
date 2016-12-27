@@ -12,7 +12,7 @@ Below is a list of projects that we have *not* sent an invitation (and perhaps w
 
 ## Invitations sent but have not started
 
-* [lila / lichess.org](https://github.com/ornicar/lila/issues/2483)
+* [lila / lichess.org](https://github.com/ornicar/lila/issues/2483) - network-accessible, widely used by many people
 
 ## Invitations sent and have started (and possibly have a badge)
 
