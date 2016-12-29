@@ -10,6 +10,7 @@ Below is a list of projects that we have *not* sent an invitation (and perhaps w
 
 * jQuery
 * [Stockfish](https://en.wikipedia.org/wiki/Stockfish_%28chess%29) - reputed to be the top FLOSS chess program. [Feature requests should be sent to their forum, not their issue tracker](https://github.com/official-stockfish/Stockfish/issues/912#issuecomment-264692018)
+* [OpenVPN](https://openvpn.net/index.php/open-source.html) - they're currently undergoing an audit
 
 ## Invitations sent but have not started
 
