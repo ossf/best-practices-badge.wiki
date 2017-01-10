@@ -61,15 +61,6 @@ To get the badge the project made two changes:
 
 "Apart from that, the project was already set, and it was nice to see that nothing fundamental was missing."
 
-# MediaWiki
-
-[MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).
-
-# Xen
-
-The Xen project is making changes based on the badge criteria; to our knowledge the details are not yet public.
-
-
 # BRL-CAD
 
 [BRL-CAD](https://bestpractices.coreinfrastructure.org/projects/66) posted the following comment on 2016-08-22:
@@ -104,6 +95,11 @@ The [CII census project now has a badge](https://bestpractices.coreinfrastructur
 [Experimental Physics and Industrial Control System (EPICS)](http://www.aps.anl.gov/epics/) is "a set of Open Source software tools, libraries and applications developed collaboratively and used worldwide to create distributed soft real-time control systems for scientific instruments such as a particle accelerators, telescopes and other large scientific experiments."  EPICS has [worked on getting](http://www.aps.anl.gov/epics/core-talk/2016/msg00314.php) a [best practices badge](https://bestpractices.coreinfrastructure.org/projects/227).  Some of the issues they worked on to get a badge were:
 * HTTPS
 * static code analysis.
+
+# Potential future entries
+
+* MediaWiki: [MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).  We expect there will be changes.
+* Xen: The Xen project is making changes based on the badge criteria.  We've been told that they've made improvements as part of their work, but to our knowledge the details are not yet public.
 
 # Comments from "Open Source Security" podcast
 
