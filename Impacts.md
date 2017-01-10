@@ -1,6 +1,8 @@
 Here are some of the OSS projects that have made improvements so that they could get a badge.  Since one of the purposes of the badge is to encourage improvements to projects if they are lacking, this is fantastic, and is evidence that the badge is helping.
 
-We're very grateful to the projects who were willing to make those changes *and* tell us about them.  This is not a complete list; projects aren't required to tell us what they changed, and we might not have recorded the changes here.  We also know that some projects, such as [openstack](https://bestpractices.coreinfrastructure.org/projects/246), didn't need to make any changes to get a badge.  But with those caveats, here is what we do know and can share.
+We're very grateful to the projects who were willing to make those changes *and* tell us about them.  This is not a complete list; projects aren't required to tell us what they changed, and we might not have recorded the changes here.  We also know that some projects, such as [openstack](https://bestpractices.coreinfrastructure.org/projects/246), didn't need to make any changes to get a badge.  [See the website for the current full list of projects who have badges](https://bestpractices.coreinfrastructure.org/projects?gteq=100); examples projects that have received a badge include the Linux kernel, Node.js, GitLab, curl, OpenSSL, GnuPG, NTPsec, Apache Syncope, openstack, Blender, and LibreOffice. 
+
+In any case, with those caveats, here is a list of some projects that made improvements due to the badge, and what those improvements were.
 
 # OWASP ZAP
 
