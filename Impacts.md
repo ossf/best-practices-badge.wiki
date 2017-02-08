@@ -98,6 +98,10 @@ The [CII census project now has a badge](https://bestpractices.coreinfrastructur
 * HTTPS
 * static code analysis.
 
+# GNU Make
+
+* HTTPS.  They depend on Savannah as their hosting system, which at the time did not support HTTPS for repositories (even though it supported HTTPS for project home pages).  We reported this problem to the Savannah maintainers, who modified their hosting system to support HTTPS for repositories.  This gives greater confidence that the software downloaded by users is what was posted on the repository.
+
 # Potential future entries
 
 * MediaWiki: [MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).  We expect there will be changes.
