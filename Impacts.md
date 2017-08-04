@@ -102,6 +102,16 @@ The [CII census project now has a badge](https://bestpractices.coreinfrastructur
 
 * HTTPS.  They depend on Savannah as their hosting system, which at the time did not support HTTPS for repositories (even though it supported HTTPS for project home pages).  We reported this problem to the Savannah maintainers, who modified their hosting system to support HTTPS for repositories.  This gives greater confidence that the software downloaded by users is what was posted on the repository.
 
+# Flawfinder
+
+[Flawfinder](https://bestpractices.coreinfrastructure.org/projects/323) is "a simple program that examines C/C++ source code and reports possible security weaknesses (“flaws”) sorted by risk level. It’s very useful for quickly finding and removing at least some potential security problems before a program is widely released to the public."
+
+This is an old project started by the CII Badging lead many years ago, before more-modern OSS development practices became common.  As a result, several changes had to be made to the flawfinder program which improved it.  These include:
+
+* Adding the use of a static analysis tool on the software.  This not only found a number of style problems that reduced readability, but it also found several bugs in the software that were repaired.
+* Adding a "CONTRIBUTING.md" file to the project to clearly explain contribution requirements.
+* Adding information on how to report vulnerabilities.
+
 # Potential future entries
 
 * MediaWiki: [MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).  We expect there will be changes.
