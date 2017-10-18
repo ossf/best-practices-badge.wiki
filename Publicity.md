@@ -5,6 +5,7 @@ Here are some examples of where the CII best practices badge has been discussed,
 * ["Best Practices Badge", FLOSS Weekly 389, 2016-05-24](https://twit.tv/shows/floss-weekly/episodes/389)
 * ["Core Infrastructure Initiative best-practices badge" by David A. Wheeler, LWN.net, 2016-06-08](https://lwn.net/Articles/690169/)
 * ["How to Get an Open Source Security Badge from CII" by Emily Ratliff and David A. Wheeler, linux.com, 2016-06-01](https://www.linux.com/blog/how-get-open-source-security-badge-cii)
+* ["Core Infrastructure Initiative (CII) Best-Practices Badge Criteria" by David A. Wheeler, June 28, 2016, IDA NS D-8054](https://www.ida.org/idamedia/Corporate/Files/Publications/IDA_Documents/ITSD/2016/D-8054.pdf)
 * ["Preventing the next Heartbleed and making FOSS more secure", interview by Mark Bohannon of David A. Wheeler, 2016-06-22, opensource.com](https://opensource.com/life/16/7/interview-david-wheeler-making-foss-more-secure)
 * ["Open Source best practices criteria", Brandon Keepers (atom text editor), 2016-07-03](http://opensoul.org/2016/07/03/cii-best-practices/).  He said, "This is a great project and is receiving adoption in some circles..." and had two suggestions: "It needs a shorter and catchier name so I can tell more people about it" and "The project could benefit from more automation and autodetection."  (David A. Wheeler agrees with both points.)
 * [*The ChangeLog* #215: Core Infrastructure Initiative Best Practices Badge with David A. Wheeler](https://changelog.com/215)
