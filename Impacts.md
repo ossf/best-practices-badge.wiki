@@ -35,6 +35,8 @@ In a private email to David A. Wheeler on 2016-08-11, Colin O'Dell reported that
 
 > The requirements to get the badge are quite extensive, so we realized we needed to do some work in order to comply. One example is that we replaced crypto algorithms that are no longer considered secure (MD5). Another example is that we updated the OPNFV wiki pages  with more specific and clear instructions on how to report security incidents. We believe that security can never be achieved by an isolated security group. The work needs to involve everybody in the project, from developers to management.
 
+See also: ["How OPNFV Earned Its Security Stripes and Received a CII Best Practices Badge" (Linux.com)](https://www.linux.com/blog/how-opnfv-earned-its-security-stripes-and-received-cii-best-practices-badge)
+
 # vim-metamath
 
 [vim-metamath has a badge](https://bestpractices.coreinfrastructure.org/projects/24).
