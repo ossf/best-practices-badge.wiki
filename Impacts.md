@@ -113,6 +113,7 @@ This is an old project started by the CII Badging lead many years ago, before mo
 * Adding the use of a static analysis tool on the software.  This not only found a number of style problems that reduced readability, but it also found several bugs in the software that were repaired.
 * Adding a "CONTRIBUTING.md" file to the project to clearly explain contribution requirements.
 * Adding information on how to report vulnerabilities.
+* Adding support for an additional package management system (pip), which made it easier for many users to install.
 
 # tuf (The Update Framework)
 
