@@ -114,10 +114,15 @@ This is an old project started by the CII Badging lead many years ago, before mo
 * Adding a "CONTRIBUTING.md" file to the project to clearly explain contribution requirements.
 * Adding information on how to report vulnerabilities.
 
+# tuf (The Update Framework)
+
+Vladimir Diaz reported the following from [tuf](https://bestpractices.coreinfrastructure.org/projects/1351):
+
+> We resolved the remaining “Warnings fixed” practice!  We got it down to less than 1 warning per 100 lines of code. The Best Practices program has been great so far.  It’s been helpful in improving quality and keeping track of our project’s progress. ... we're adopting it for many of our other projects too.  More to come! (Emails from 2017-11-21)
+
 # Potential future entries
 
 * MediaWiki: [MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).  We expect there will be changes.
-* Xen: The Xen project is making changes based on the badge criteria.  We've been told that they've made improvements as part of their work, but to our knowledge the details are not yet public.
 
 # Comments from "Open Source Security" podcast
 
