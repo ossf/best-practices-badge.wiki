@@ -118,7 +118,9 @@ This is an old project started by the CII Badging lead many years ago, before mo
 
 Vladimir Diaz reported the following from [tuf](https://bestpractices.coreinfrastructure.org/projects/1351):
 
-> We resolved the remaining “Warnings fixed” practice!  We got it down to less than 1 warning per 100 lines of code. The Best Practices program has been great so far.  It’s been helpful in improving quality and keeping track of our project’s progress. ... we're adopting it for many of our other projects too.  More to come! (Emails from 2017-11-21)
+> We resolved the remaining “Warnings fixed” practice!  We got it down to less than 1 warning per 100 lines of code.
+
+> The Best Practices program has been great so far.  It’s been helpful in improving quality and keeping track of our project’s progress. ... we're adopting it for many of our other projects too.  More to come! (Emails from 2017-11-21)
 
 # Potential future entries
 
