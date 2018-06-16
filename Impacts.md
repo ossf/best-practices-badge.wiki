@@ -123,6 +123,10 @@ Vladimir Diaz reported the following from [tuf](https://bestpractices.coreinfras
 
 > The Best Practices program has been great so far.  It’s been helpful in improving quality and keeping track of our project’s progress. ... we're adopting it for many of our other projects too.  More to come! (Emails from 2017-11-21)
 
+# Zephyr
+
+"Thank you. The program overall has been *very* helpful in training up a security team from scratch and giving a new project a checklist to aim at. [The] CII's badge program has been used to create a best practice here." (Kate Stewart, 2018-06-16)
+
 # Potential future entries
 
 * MediaWiki: [MediaWiki is working on a badge](https://bestpractices.coreinfrastructure.org/projects/24). [MediaWiki has a separate wiki page detailing progress](https://www.mediawiki.org/wiki/Core_Infrastructure_Initiative_Best_Practices_badge).  We expect there will be changes.
