@@ -8,3 +8,4 @@ Here are some wiki pages you might want to see:
 * [Installation](Installation)
 * [Invitations](Invitations)
 * [Publicity](Publicity)
+* [Videos](Videos)
