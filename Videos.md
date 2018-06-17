@@ -1,7 +1,7 @@
 Here are some videos about the CII Best Practices Badge:
 
 * [Quick demo on how to start getting a CII Best Practices badge](https://www.youtube.com/watch?v=dhLYLpsvvc0)
-* [CII Best Practices Badge, 1.5 Years Later, Linux Security Summit North America 2017 (2017-09-14)](https://lss2017.sched.com/event/BKOh/cii-best-practices-badge-15-years-later-david-wheeler-ida?iframe=no&w=100%&sidebar=yes&bg=no) (video not currently available)
+* [CII Best Practices Badge, 1.5 Years Later, Linux Security Summit North America 2017 (2017-09-14)](https://lss2017.sched.com/event/BKOh/cii-best-practices-badge-15-years-later-david-wheeler-ida?iframe=no&w=100%&sidebar=yes&bg=no) (video not currently available) ([PDF](http://events17.linuxfoundation.org/sites/events/files/slides/cii-bp-badge-2017-09_0.pdf))
 * [CII Best Practices Badge, 1 Year Later - David Wheeler, IDA (2017-02-08)](https://www.youtube.com/watch?v=0ubRjdm1QpY)
 * [FLOSS Weekly 389 Best Practices Badge (2016-05-24)](https://twit.tv/shows/floss-weekly/episodes/389)
 
