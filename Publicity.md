@@ -1,4 +1,4 @@
-Here are some examples of where the CII best practices badge has been discussed, including our efforts to let people know about it.
+Here are some examples of where the CII best practices badge has been publicly discussed.  This includes our efforts to let people know about it, as well as others' public discussion about it that have reached many people.
 
 * ["Free Badge Program Signals What Open Source Projects Meet Criteria for Security, Quality and Stability" (Linux Foundation Press release), 2016-05-03](https://www.coreinfrastructure.org/news/announcements/2016/05/free-badge-program-signals-what-open-source-projects-meet-criteria)
 * ["Linux Foundation launches badge program to boost open source security" by Charlie Osborne, May 3, 2016](http://www.zdnet.com/article/linux-foundation-launches-badge-program-to-boost-open-source-security/)
@@ -20,3 +20,7 @@ Here are some examples of where the CII best practices badge has been discussed,
 * ["CII Best Practices Badge, 1.5 years later" by David Wheeler, Linux Security Summit 2017, Los Angeles, CA, 2017-09-14](http://events.linuxfoundation.org/sites/events/files/slides/cii-bp-badge-2017-09_0.pdf)
 * ["How to Develop Secure Applications: The BadgeApp Example" (video) by David A. Wheeler, 2017-09-18](https://www.youtube.com/watch?v=5a5D4d6hcEY)
 * ["Should R Consortium Recommend CII Best Practices Badge for R Packages: Latest Survey Results" by Mark Hornick (July 26, 2018), R Consortium Project blog](https://www.r-consortium.org/blog/2018/07/26/should-r-consortium-recommend-cii-best-practices-badge-for-r-packages-latest-survey-results)
+* ["The Only Linux Foundation CII Gold Rated Project Is a .. PHP Markdown Parser" on Hacker News](https://news.ycombinator.com/item?id=18157494).  This was a posting by reindeerer, who later explained that his point was "Certainly not knocking on the badge or the practices. I just found it amusing that PHP often gets a bad rap, but then shows up at the top of the listed projects for objectively good development practices."  This included a few interesting comments:
+    - exikyut said, "I just found and read through the criteria list. It's mind-bogglingly exhaustive, but in a very good way, and an excellent catalyst for maintainable, secure software. I'd regard it as universally applicable to any and all code."
+    - reindeerer said, "Best practices are a bit like good genes. By no means a guarantee of success, fame, glory and riches, but damn if they don't make things easier."
+    - throwaway2048 said, "I see absolutely nothing dogmatic or cargo cult about the recommendations they make. They are completely sensible, and a decent guideline for improving the technical support infrastructure of a project."
