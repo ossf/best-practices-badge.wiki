@@ -1,5 +1,6 @@
 Here are some examples of where the CII best practices badge has been publicly discussed.  This includes our efforts to let people know about it, as well as others' public discussion about it that have reached many people.
 
+* [FLOSS Weekly 550: CII Best Practices Badge Update, 2019-10-12](https://twit.tv/shows/floss-weekly/episodes/550)
 * ["Free Badge Program Signals What Open Source Projects Meet Criteria for Security, Quality and Stability" (Linux Foundation Press release), 2016-05-03](https://www.coreinfrastructure.org/news/announcements/2016/05/free-badge-program-signals-what-open-source-projects-meet-criteria)
 * ["Linux Foundation launches badge program to boost open source security" by Charlie Osborne, May 3, 2016](http://www.zdnet.com/article/linux-foundation-launches-badge-program-to-boost-open-source-security/)
 * ["CII’s Best Practices badge program is making open source projects more secure" by Swapnil Bhartiya, CIO, May 3, 2016](https://www.cio.com/article/3065228/linux/cii-s-best-practices-badge-program-is-making-open-source-projects-more-secure.html)
