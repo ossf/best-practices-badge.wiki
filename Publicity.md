@@ -1,5 +1,6 @@
 Here are some examples of where the CII best practices badge has been publicly discussed.  This includes our efforts to let people know about it, as well as others' public discussion about it that have reached many people.  They are listed here in reverse chronological order:
 
+& ["Why CII best practices gold badges are important", 2020-06-17](https://www.linuxfoundation.org/blog/2020/06/why-cii-best-practices-gold-badges-are-important/)
 * [FLOSS Weekly 550: CII Best Practices Badge Update, 2019-10-12](https://twit.tv/shows/floss-weekly/episodes/550)
 * [FLOSS Weekly 522: Railroader](https://twit.tv/shows/floss-weekly/episodes/522) primarily discussed the [Railroader](https://railroader.org) project, but it also touched on the continued progress of the CII Best Practices badge.
 * [_Core Infrastructure Initiative (CII) Best Practices Badge in 2019_ by David A. Wheeler (2019-03-14)](https://events.linuxfoundation.org/wp-content/uploads/2018/07/cii-bp-badge-2019-03.pdf) was a presentation at the Linux Foundation's Open Source Leadership Summit 2019 in Half Moon Bay, CA.  This gave the latest status about the badging project.
