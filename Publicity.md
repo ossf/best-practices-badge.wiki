@@ -1,10 +1,11 @@
-Here are some examples of where the CII best practices badge has been publicly discussed.  This includes our efforts to let people know about it, as well as others' public discussion about it that have reached many people.  They are listed here in reverse chronological order:
+Here are some examples of where the CII best practices badge has been publicly discussed.  This includes our efforts to let people know about it, as well as others' public discussion about it that have reached many people. They are listed here in reverse chronological order:
 
 * ["Why CII best practices gold badges are important", 2020-06-17](https://www.linuxfoundation.org/blog/2020/06/why-cii-best-practices-gold-badges-are-important/)
 * [FLOSS Weekly 550: CII Best Practices Badge Update, 2019-10-12](https://twit.tv/shows/floss-weekly/episodes/550)
 * [FLOSS Weekly 522: Railroader](https://twit.tv/shows/floss-weekly/episodes/522) primarily discussed the [Railroader](https://railroader.org) project, but it also touched on the continued progress of the CII Best Practices badge.
 * [_Core Infrastructure Initiative (CII) Best Practices Badge in 2019_ by David A. Wheeler (2019-03-14)](https://events.linuxfoundation.org/wp-content/uploads/2018/07/cii-bp-badge-2019-03.pdf) was a presentation at the Linux Foundation's Open Source Leadership Summit 2019 in Half Moon Bay, CA.  This gave the latest status about the badging project.
 * [_A Sample Security Assurance Case Pattern_ (2018)](https://www.ida.org/idamedia/Corporate/Files/Publications/IDA_Documents/ITSD/2019/P-9278.pdf) discusses how to create secure software by applying an assurance case, and uses the Badge Application's assurance case as an example.
+* [An introduction to the CII Best Practices Badge by David A. Wheeler, 2018-11-01](https://www.youtube.com/watch?v=JMptmhV06j8&feature=youtu.be)
 * ["The Only Linux Foundation CII Gold Rated Project Is a .. PHP Markdown Parser" on Hacker News (2018-10-06)](https://news.ycombinator.com/item?id=18157494).  This was a posting by reindeerer, who later explained that his point was "Certainly not knocking on the badge or the practices. I just found it amusing that PHP often gets a bad rap, but then shows up at the top of the listed projects for objectively good development practices."  This included a few interesting comments:
     - exikyut said, "I just found and read through the criteria list. It's mind-bogglingly exhaustive, but in a very good way, and an excellent catalyst for maintainable, secure software. I'd regard it as universally applicable to any and all code."
     - reindeerer said, "Best practices are a bit like good genes. By no means a guarantee of success, fame, glory and riches, but damn if they don't make things easier."
@@ -29,3 +30,5 @@ Here are some examples of where the CII best practices badge has been publicly d
 * ["CII’s Best Practices badge program is making open source projects more secure" by Swapnil Bhartiya, CIO, May 3, 2016](https://www.cio.com/article/3065228/linux/cii-s-best-practices-badge-program-is-making-open-source-projects-more-secure.html)
 * ["Linux Foundation launches badge program to boost open source security" by Charlie Osborne, May 3, 2016](http://www.zdnet.com/article/linux-foundation-launches-badge-program-to-boost-open-source-security/)
 * ["Free Badge Program Signals What Open Source Projects Meet Criteria for Security, Quality and Stability" (Linux Foundation Press release), 2016-05-03](https://www.coreinfrastructure.org/news/announcements/2016/05/free-badge-program-signals-what-open-source-projects-meet-criteria)
+
+Also [look at our list of videos](https://github.com/coreinfrastructure/best-practices-badge/wiki/Videos)
