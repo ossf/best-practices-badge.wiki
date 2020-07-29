@@ -1,5 +1,6 @@
 Here are some examples of where the CII best practices badge has been publicly discussed.  This includes our efforts to let people know about it, as well as others' public discussion about it that have reached many people. They are listed here in reverse chronological order:
 
+* [CHAOSSCast 10: Managing Risks and Opportunities in Open Source with Frank Nagle & David A. Wheeler](https://podcast.chaoss.community/10),  2020-07-24
 * ["Why CII best practices gold badges are important", 2020-06-17](https://www.linuxfoundation.org/blog/2020/06/why-cii-best-practices-gold-badges-are-important/)
 * The [Zephyr section](https://se.ewi.tudelft.nl/desosa2019/chapters/zephyr/#Autotools) of the [*Delft Students on Software Architecture: DESOSA 2019* 2019-12-20](https://se.ewi.tudelft.nl/desosa2019/) (an architecture class' team report where they examined open source software projects notes the CII Best Practices badge work: "In conclusion, Zephyr could serve as a role model not only for Real-time Operating Systems, but also for open-source software projects in general... They follow some of the [CII best] practices as can be seen from their gold badge and this process goes a long way in avoiding technical debt."
 * [FLOSS Weekly 550: CII Best Practices Badge Update, 2019-10-12](https://twit.tv/shows/floss-weekly/episodes/550)
